@@ -1,5 +1,6 @@
 # Welcome to the CleeControl wiki!
 
+
 CleeControl is a HTML based controller that is made for controlling all the various overlays made for SpyParty streams. 
 
 ![Image of Controller](https://i.ibb.co/hZ81pP5/controller.png)
